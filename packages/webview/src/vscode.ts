@@ -4,7 +4,7 @@ import type { Bridge } from 'extension/Bridge'
 import { bridgeMock } from './bridge-mock'
 
 export const vscode: VSCodeWebInterface<Bridge> = isVSCodeEnvironment()
-  ? new VSCodeWeb({})
+  ? new VSCodeWeb({}, () => {})
   : new VSCodeWebMock({}, bridgeMock)
 const vsHooks = createVSCodeHooks(vscode)
 export const useBridgeState = vsHooks.useState
