@@ -58,7 +58,7 @@ The file will be created at `./out/vscode-extension-{version}.vsix`.
 To run and debug the extension, open the root directory in VSCode, place your breakpoints, and press "F5".
 
 ## Running the webview in the browser
-It's no great to develop and debug a web app from within a vscode extension. For this reason, you can run the webview on the browser just
+It's not great to develop and debug a web app from within a vscode extension. For this reason, you can run the webview on the browser just
 like any other web application:
 
 ```sh
